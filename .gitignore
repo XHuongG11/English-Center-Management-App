@@ -1,0 +1,42 @@
+# Build Folders
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio files
+*.user
+*.suo
+*.vscode/
+*.vs/
+*.sln.docstates
+
+# Rider IDE files (nếu dùng)
+.idea/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Entity Framework migrations
+Migrations/Designer.cs
+Migrations/*.csproj.user
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
